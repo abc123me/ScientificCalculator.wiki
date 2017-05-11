@@ -6,12 +6,11 @@ They can be added by the following methods this directly makes a call to the int
 cp.addFunction(UnaryFunction f);
 cp.addFunction(BinaryFunction f);
 ```
-## Function hiearchy
+## Function hierarchy  
 There are two main types of functions
-- FunctionDrawParameters
-  - UnaryFunction
-    - PointSlopeLine
-  - BinaryFunction
-    - PolarFunction
+- UnaryFunction
+  - PointSlopeLine
+- BinaryFunction
+  - PolarFunction
 
   
