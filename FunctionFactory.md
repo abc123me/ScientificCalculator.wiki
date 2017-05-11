@@ -16,4 +16,4 @@ It has the following templates:
 | ax<sup>2</sup> + bx + c | `FunctionFactory.quadratic(double a, double b, double c)`        | a - Multiplier<br>b - Coefficent<br> c - Constant
 | a(x - h)<sup>2</sup> + k| `FunctionFactory.quadratic(Vector2Precise vertex, double a)`     | h - vertex.x <br>k - vertex.y<br>a - Multiplier
 | mx + b                  | `FunctionFactory.line(double m, double b)`                       | m - slope<br>b - y intercept
-| (x - h)<sup>2</sup> + (y - k)<sup>2</sup> = r <sup>2</sup>  | `FunctionFactory.circle(Vector2Precise vertex, double r)`      | r - Radius<br>h - vertex.x<br>k - vertex.y
+| r * cos(t) + x, r * sin(t) + y  | `FunctionFactory.circle(Vector2Precise vertex, double r)`      | r - Radius<br>h - vertex.x<br>k - vertex.y
