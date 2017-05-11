@@ -5,8 +5,11 @@ Graphing is done via the CoordinatePlane contained in the package `net.net16.jer
 The CoordinatePlane extends JComponent, so it can be simply added to an existing GUI, Unlike [jzy3d](http://www.jzy3d.org/) which is inconvient to use and needs [JOGL](https://jogamp.org/jogl/www/) to work this can easily be created using only `javax.swing.*`!
 <br>
 ``` Java
-package example;
-import javax.swing.*;
+package net.net16.jeremiahlowe.scicalc.testing;
+
+import javax.swing.JFrame;
+import net.net16.jeremiahlowe.scicalc.cartesian_plane.CoordinatePlane;
+
 public class Example{
     public static void main(String[] args){ 
         CoordinatePlane cp = new CoordinatePlane();
