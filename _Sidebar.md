@@ -5,6 +5,7 @@
   - [UnaryFunction](https://github.com/abc123me/ScientificCalculator/wiki/Functions#unaryfunction)
   - [BinaryFunction](https://github.com/abc123me/ScientificCalculator/wiki/Functions#binaryfunction)
   - [PolarFunction](https://github.com/abc123me/ScientificCalculator/wiki/Functions#polarfunction)
+  - [PointSlopeLine](https://github.com/abc123me/ScientificCalculator/wiki/Functions#pointslopeline)
 - [FunctionFactory](https://github.com/abc123me/ScientificCalculator/wiki/FunctionFactory#functionfactory)
 
 
