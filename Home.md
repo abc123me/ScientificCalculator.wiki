@@ -50,7 +50,7 @@ The UnaryFunction is a normal function as you have probably seen in high school,
   ```
   Or via the FunctionFactory we can just do:  
   `UnaryFunction quad = FunctionFactory.quadratic(1, 0, -1);`
-- Let's make it graph on the x-axis! 'quad.drawOnX = true;`
+- Let's make it graph on the x-axis! `quad.drawOnX = true;`
   
   
   
