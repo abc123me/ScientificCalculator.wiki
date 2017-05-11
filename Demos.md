@@ -1,3 +1,16 @@
+# Demos
+## Basic usage
+Making a coordinate plane, with window:  
+`CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();`
+### Other constructors
+``` Java
+makePlaneWindow2D(String title)
+makePlaneWindow2D(boolean fullscreen)
+makePlaneWindow2D(int width, int height)
+makePlaneWindow2D(String title, boolean fullscreen)
+makePlaneWindow2D(String title, int width, int height)
+makePlaneWindow2D(String title, boolean fullscreen, int width, int height)
+```
 ## Points
 Let's start by making a coordinate plane using the PlaneFactory, so we don't have to create a JFrame and configure everything.  
 `CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();`  
