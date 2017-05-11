@@ -1,6 +1,8 @@
 # Functions
 Functions are the method for actually drawing (there are two others) to the plane  
 They can be added by the following methods this directly makes a call to the internal call FunctionManager which draws and deals with functions, then calls the recalculate() method  
+The default constructor for all functions is:  
+`new <Function>();`
 ``` Java
 // cp is an instance of CoordinatePlane
 cp.addFunction(UnaryFunction f);
@@ -26,6 +28,7 @@ The UnaryFunction is a normal function as you have probably seen in high school,
   Or via the FunctionFactory we can just do:  
   `UnaryFunction quad = FunctionFactory.quadratic(1, 0, -1);`
 - Let's make it graph on the x-axis! `quad.drawOnX = true;`
+- The hasLimits field should be ignored, it attempts to not draw the line on plane's border
 
 ## BinaryFunction
 The BinaryFunction is a function in which there is one changing variable and 2 output variables (x and y),the range of these variables, by default, is '0 to two pi', but can be changed by overriding the methods `double getThetaMin()` and `double getThetaMax()`, this type of function has a custom increment, normally the increment is calculated by `return (getThetaMax() - getThetaMin()) / 100d;`, These will allow circles, etc.
@@ -54,4 +57,6 @@ Then we can add r(t) = Your polar function here
     }
     ```
 ## PointSlopeLine
-An extension of the UnaryFunction, the PointSlopeSLine, is as the name suggests, a Point-Slope Line, the `drawOnX` parameter is automatically set in the constructor (to avoid division by zero errors)
+An extension of the UnaryFunction, the PointSlopeSLine, is as the name suggests, a Point-Slope Line, the `drawOnX` parameter is automatically set in the constructor (to avoid division by zero errors)  
+The PointSlopeLine has a different constructor from everything else: 
+`new PointSlopeLine(Point a, Point b)` or `public PointSlopeLine(Vector2Precise a, Vector2Precise b)`
