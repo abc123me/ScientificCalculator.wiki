@@ -6,12 +6,12 @@ They can be added by the following methods this directly makes a call to the int
 cp.addFunction(UnaryFunction f);
 cp.addFunction(BinaryFunction f);
 ```
-## Function hierarchy  
-There are two main types of functions
-- [UnaryFunction](#unaryfunction)
-  - PointSlopeLine
-- [BinaryFunction](#binaryfunction)
-  - PolarFunction
+## Function types  
+There are four main types of functions
+- [UnaryFunction](#unaryfunction) (extends FunctionDrawParameters)
+- PointSlopeLine (extends UnaryFunction)
+- [BinaryFunction](#binaryfunction) (extends FunctionDrawParameters)
+- PolarFunction (extends BinaryFunction)
 
 ## UnaryFunction
 The UnaryFunction is a normal function as you have probably seen in high school, there is one changing variable and one output variable, Really basic and simple, Here are some examples with their Java counterparts:
