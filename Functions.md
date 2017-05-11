@@ -8,9 +8,9 @@ cp.addFunction(BinaryFunction f);
 ```
 ## Function hierarchy  
 There are two main types of functions
-- [UnaryFunction](#UnaryFunction)
+- [UnaryFunction](#unaryfunction)
   - PointSlopeLine
-- [BinaryFunction](#BinaryFunction)
+- [BinaryFunction](#binaryfunction)
   - PolarFunction
 
 ## UnaryFunction
@@ -42,11 +42,11 @@ The BinaryFunction is a function in which there is one changing variable and 2 o
   ```
 - An extension of this is the PolarFunction which is essentially a Binary function where: 
   `(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2pi`
-  Then we have r(t) = <Your polar function here>
+  Then we can add r(t) = Your polar function here
   - Eg: A spiral (r(t) = 3t)  
   - In Java this would be:
     ``` Java
-    PolarFunction spiral = newPolarFunction(){
+    PolarFunction spiral = new PolarFunction(){
        public double r(double t){
           return 3 * t;
        }
