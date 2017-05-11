@@ -8,13 +8,13 @@ cp.addFunction(BinaryFunction f);
 ```
 ## Function hierarchy  
 There are two main types of functions
-- UnaryFunction
+- [UnaryFunction](## UnaryFunction)
   - PointSlopeLine
-- BinaryFunction
+- [BinaryFunction](## BinaryFunction)
   - PolarFunction
 
 ## UnaryFunction
-The UnaryFunction is a normal function as you have probably seen in high school, Really basic and simple, Here are some examples with their Java counterparts:
+The UnaryFunction is a normal function as you have probably seen in high school, there is one changing variable and one output variable, Really basic and simple, Here are some examples with their Java counterparts:
 - Quadratic (y = x<sup>2</sup> - 1)  
   ``` Java
   UnaryFunction quad = new UnaryFunction(){
@@ -27,4 +27,28 @@ The UnaryFunction is a normal function as you have probably seen in high school,
   `UnaryFunction quad = FunctionFactory.quadratic(1, 0, -1);`
 - Let's make it graph on the x-axis! `quad.drawOnX = true;`
 
-  
+## BinaryFunction
+The BinaryFunction is a function in which there is one changing variable and 2 output variables (x and y),the range of these variables, by default, is '0 to two pi', but can be changed by overriding the methods `double getThetaMin()` and `double getThetaMax()`, this type of function has a custom increment, normally the increment is calculated by `return (getThetaMax() - getThetaMin()) / 100d;`, These will allow circles, etc.
+- Circle (x = cos t, y = sin t where {0 < t < 2pi})
+  ``` Java
+  BinaryFunction circle = new BinaryFunction(){
+     public double Xt(double t){
+        return Math.cos(t);
+     }
+     public double Yt(double t){
+        return Math.sin(t);
+     }
+  }
+  ```
+- An extension of this is the PolarFunction which is essentially a Binary function where: 
+  `(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2pi`
+  Then we have r(t) = <Your polar function here>
+  - Eg: A spiral (r(t) = 3t)  
+  - In Java this would be:
+    ``` Java
+    PolarFunction spiral = newPolarFunction(){
+       public double r(double t){
+          return 3 * t;
+       }
+    }
+    ```
