@@ -1,5 +1,6 @@
 ## Table of contents
 - [Demos](https://github.com/abc123me/ScientificCalculator/wiki/Demos)
+  - [Basic usage](https://github.com/abc123me/ScientificCalculator/wiki/Demos#basicusage)
 - [CoordinatePlane](https://github.com/abc123me/ScientificCalculator/wiki/CoordinatePlane)
 - [Functions](https://github.com/abc123me/ScientificCalculator/wiki/Functions)
   - [UnaryFunction](https://github.com/abc123me/ScientificCalculator/wiki/Functions#unaryfunction)
