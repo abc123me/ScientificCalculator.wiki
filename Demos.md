@@ -44,14 +44,17 @@ cp.takeScreenshot("demos/images/basic-usage-result-3.png", "png");
 ```
 ![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-3.png?raw=true)
 So, now we have a parabola, cool in all, but we can re-position it, and rename it.  
-And we will also add in a circle  
 ``` Java
 para.h = p.position.x;
 para.k = p.position.y;
 p.fLabel.label = "A parabola!";
+```
+![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-4.png?raw=true)
+And we will also add in a circle using the FunctionFactory
+``` Java
 BinaryFunction pf = FunctionFactory.circle(p.position, 2);
 cp.addFunction(pf);
 cp.recalculate();
 cp.takeScreenshot("demos/images/basic-usage-result-4.png", "png");
 ```
-![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-4.png?raw=true)
+![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-5.png?raw=true)
