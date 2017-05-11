@@ -1,1 +1,1 @@
-# BInaryFunction
+# BinaryFunction
