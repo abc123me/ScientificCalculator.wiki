@@ -9,9 +9,9 @@ cp.addFunction(BinaryFunction f);
 ## Function types  
 There are four main types of functions
 - [UnaryFunction](#unaryfunction) (extends FunctionDrawParameters)
-- PointSlopeLine (extends UnaryFunction)
+- [PointSlopeLine](#pointslopeline) (extends UnaryFunction)
 - [BinaryFunction](#binaryfunction) (extends FunctionDrawParameters)
-- PolarFunction (extends BinaryFunction)
+- [PolarFunction](#polarfunction) (extends BinaryFunction)
 
 ## UnaryFunction
 The UnaryFunction is a normal function as you have probably seen in high school, there is one changing variable and one output variable, Really basic and simple, Here are some examples with their Java counterparts:
@@ -41,7 +41,7 @@ The BinaryFunction is a function in which there is one changing variable and 2 o
   }
   ```
 ## PolarFunction
-An extension of this is the PolarFunction which is essentially a Binary function where:  
+An extension of the BinaryFunction is the PolarFunction which is essentially a Binary function where:  
 `(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2pi`  
 Then we can add r(t) = Your polar function here
   - Eg: A spiral (r(t) = 3t)  
@@ -53,3 +53,5 @@ Then we can add r(t) = Your polar function here
        }
     }
     ```
+## PointSlopeLine
+An extension of the UnaryFunction, the PointSlopeSLine, is as the name suggests, a Point-Slope Line, the `drawOnX` parameter is automatically set in the constructor (to avoid division by zero errors)
