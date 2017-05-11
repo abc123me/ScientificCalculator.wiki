@@ -10,6 +10,9 @@ j.add(cp);
 j.setBounds(100, 100, 300, 300);
 j.setVisible(true);
 ```
+There is also a planefactory which will allow you to make a CoordinatePlane just like this:  
+`CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();`
+
 ### Modifying the plane:
 - To resize the viewport use the method `setViewortSize(double width, double height)`
 - To redraw/repaint use the method 'recalculate()' not 'repaint()'
