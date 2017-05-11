@@ -35,3 +35,5 @@ CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();
 });
 cp.takeScreenshot("demos/github-logo-paint-handler.png", "png");
 ```
+Results in:  
+![Result image](https://raw.githubusercontent.com/abc123me/ScientificCalculator/master/demos/github-logo-paint-handler.png)
