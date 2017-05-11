@@ -1,8 +1,0 @@
-- Graphing
-  - CoordinatePlane
-  - Functions
-    - UnaryFunction
-      - PointSlopeLine
-    - BinaryFunction
-      - PolarFunction
-  - Points
