@@ -12,13 +12,6 @@ There are various Graphical items that are drawn with the CoordinatePlane they a
 8. PaintHandlers.postPaint()
 # PlanePaintHandler
 The PlanePaintHandler is an interface that is used to register custom painting onto the CoordinatePlane, this is very useful if you would like to add text or draw figures on the plane  
-Here are some practical examples:
-- Plot your minecraft health over time
-- Plot voltage output from a solar array over time
-- Make cool animations
-- Play tic-tac-toe
-- Add a background image
-- Whatever you want
 To use the PlanePaintHandler is very simple:
 ``` Java
 CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();
