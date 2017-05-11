@@ -8,9 +8,9 @@ cp.addFunction(BinaryFunction f);
 ```
 ## Function hierarchy  
 There are two main types of functions
-- [UnaryFunction](## UnaryFunction)
+- [UnaryFunction](##UnaryFunction)
   - PointSlopeLine
-- [BinaryFunction](## BinaryFunction)
+- [BinaryFunction](##BinaryFunction)
   - PolarFunction
 
 ## UnaryFunction
