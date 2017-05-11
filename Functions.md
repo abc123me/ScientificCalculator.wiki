@@ -40,9 +40,10 @@ The BinaryFunction is a function in which there is one changing variable and 2 o
      }
   }
   ```
-- [](#polar-function) An extension of this is the PolarFunction which is essentially a Binary function where: 
-  `(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2pi`
-  Then we can add r(t) = Your polar function here
+## PolarFunction
+An extension of this is the PolarFunction which is essentially a Binary function where:  
+`(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2pi`  
+Then we can add r(t) = Your polar function here
   - Eg: A spiral (r(t) = 3t)  
   - In Java this would be:
     ``` Java
