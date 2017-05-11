@@ -31,8 +31,8 @@ The UnaryFunction is a normal function as you have probably seen in high school,
 - The hasLimits field should be ignored, it attempts to not draw the line on plane's border
 
 ## BinaryFunction
-The BinaryFunction is a function in which there is one changing variable and 2 output variables (x and y),the range of these variables, by default, is '0 to two pi', but can be changed by overriding the methods `double getThetaMin()` and `double getThetaMax()`, this type of function has a custom increment, normally the increment is calculated by `return (getThetaMax() - getThetaMin()) / 100d;`, These will allow circles, etc.
-- Circle (x = cos t, y = sin t where {0 < t < 2pi})
+The BinaryFunction is a function in which there is one changing variable and 2 output variables (x and y),the range of these variables, by default, is '0 to 2π', but can be changed by overriding the methods `double getThetaMin()` and `double getThetaMax()`, this type of function has a custom increment, normally the increment is calculated by `return (getThetaMax() - getThetaMin()) / 100d;`, These will allow circles, etc.
+- Circle (x = cos t, y = sin t where {0 < t < 2π})
   ``` Java
   BinaryFunction circle = new BinaryFunction(){
      public double Xt(double t){
@@ -45,7 +45,7 @@ The BinaryFunction is a function in which there is one changing variable and 2 o
   ```
 ## PolarFunction
 An extension of the BinaryFunction is the PolarFunction which is essentially a Binary function where:  
-`(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2pi`  
+`(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2π`  
 Then we can add r(t) = Your polar function here
   - Eg: A spiral (r(t) = 3t)  
   - In Java this would be:
