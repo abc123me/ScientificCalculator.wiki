@@ -19,4 +19,8 @@ Let's move it down some
 After we move it, we need to update the CoordinatePlane  
 `cp.recalculate();`  
 Here's our result (via. `cp.takeScreenshot()`):  
-![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/basic-usage-result-2.png?raw=true)
+![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/basic-usage-result-2.png?raw=true)  
+
+## Functions
+First, We will create our CoordinatePlane 
+`CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();`
