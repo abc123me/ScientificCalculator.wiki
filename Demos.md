@@ -15,13 +15,13 @@ p.fLabel.label = "Our point!";
 Now to add the point  
 `cp.addPoint(p);`  
 Heres the result (via. `cp.takeScreenshot()`):  
-![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-1.png?raw=true)  
+![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/functions-and-points-1.png?raw=true)  
 Let's move it down some  
 `p.position.y -= 0.5d;`  
 After we move it, we need to update the CoordinatePlane  
 `cp.recalculate();`  
 Here's our result (via. `cp.takeScreenshot()`):  
-![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-2.png?raw=true)  
+![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/functions-and-points-2.png?raw=true)  
 
 ## Functions
 Please refer to the [Points demo](#points), we will be using the code from it
@@ -40,7 +40,7 @@ Now, we will add it to the CoordinatePlane
 Parabola para = new Parabola();
 cp.addFunction(para);
 cp.recalculate();
-cp.takeScreenshot("demos/images/basic-usage-result-3.png", "png");
+cp.takeScreenshot("demos/images/functions-and-points-3.png", "png");
 ```
 ![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-3.png?raw=true)  
 So, now we have a parabola, cool in all, but we can re-position it, and rename it.  
@@ -49,7 +49,7 @@ para.h = p.position.x;
 para.k = p.position.y;
 p.fLabel.label = "A parabola!";
 cp.recalculate();
-cp.takeScreenshot("demos/images/basic-usage-result-4.png", "png");
+cp.takeScreenshot("demos/images/functions-and-points-4.png", "png");
 ```
 ![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-4.png?raw=true)  
 And we will also add in a circle using the FunctionFactory
@@ -57,6 +57,6 @@ And we will also add in a circle using the FunctionFactory
 BinaryFunction pf = FunctionFactory.circle(p.position, 2);
 cp.addFunction(pf);
 cp.recalculate();
-cp.takeScreenshot("demos/images/basic-usage-result-5.png", "png");
+cp.takeScreenshot("demos/images/functions-and-points-5.png", "png");
 ```
 ![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/images/basic-usage-result-5.png?raw=true)  
