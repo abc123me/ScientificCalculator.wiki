@@ -58,5 +58,5 @@ Then we can add r(t) = Your polar function here
     ```
 ## PointSlopeLine
 An extension of the UnaryFunction, the PointSlopeSLine, is as the name suggests, a Point-Slope Line, the `drawOnX` parameter is automatically set in the constructor (to avoid division by zero errors)  
-The PointSlopeLine has a different constructor from everything else: 
-`new PointSlopeLine(Point a, Point b)` or `public PointSlopeLine(Vector2Precise a, Vector2Precise b)`
+The PointSlopeLine has a different constructor from everything else:  
+`new PointSlopeLine(Point a, Point b)` or `public PointSlopeLine(Vector2Precise a, Vector2Precise b)`  
