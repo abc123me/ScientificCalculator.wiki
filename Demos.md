@@ -12,7 +12,11 @@ p.fLabel.label = "Our point!";
 ```  
 Now to add the point  
 `cp.addPoint(p);`  
+Heres the result (via. `cp.takeScreenshot()`):  
+![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/basic-usage-result-1.png?raw=true)  
 Let's move it down some  
 `p.position.y -= 0.5d;`  
 After we move it, we need to update the CoordinatePlane  
 `cp.recalculate();`  
+Here's our result (via. `cp.takeScreenshot()`):  
+![Result](https://github.com/abc123me/ScientificCalculator/blob/master/demos/basic-usage-result-2.png?raw=true)
