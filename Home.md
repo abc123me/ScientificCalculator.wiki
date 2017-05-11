@@ -47,5 +47,6 @@ The UnaryFunction is a normal function as you have probably seen in high school,
       }
   }
   ```
+  Or via the FunctionFactory we can just do `UnaryFunction quad = FunctionFactory.quadratic(1, 0, 0);`
   
   
