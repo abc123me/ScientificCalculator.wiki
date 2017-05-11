@@ -8,7 +8,7 @@ cp.addFunction(BinaryFunction f);
 ```
 ## Function hierarchy  
 There are two main types of functions
-- UnaryFunction
+- [UnaryFunction](https://github.com/abc123me/ScientificCalculator/wiki/UnaryFunction)
   - PointSlopeLine
 - BinaryFunction
   - PolarFunction
