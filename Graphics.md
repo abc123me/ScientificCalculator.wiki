@@ -32,7 +32,6 @@ cp.addPaintHandler(new PlanePaintHandler() {
 	    URL url = new URL("https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png");
 	    g.drawImage(Toolkit.getDefaultToolkit().getImage(url), 0, 0, cp.getWidth(), cp.getHeight(), null);
 	    cp.recalculate();
-            cp.takeScreenshot("demos/github-logo-paint-handler.png", "png");
 	} catch (Exception e) {
 	    e.printStackTrace();
 	}
@@ -40,4 +39,5 @@ cp.addPaintHandler(new PlanePaintHandler() {
     @Override public void paint(Graphics g) {}
     @Override public void postPaint(Graphics g) {}
 });
+cp.takeScreenshot("demos/github-logo-paint-handler.png", "png");
 ```
