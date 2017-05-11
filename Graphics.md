@@ -22,19 +22,13 @@ Here are some practical examples:
 To use the PlanePaintHandler is very simple:
 ``` Java
 CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();
-cp.addPaintHandler(new PlanePaintHandler() {
+    cp.addPaintHandler(new PlanePaintHandler() {
     @Override
     public void prePaint(Graphics g) {
-	int width = cp.getWidth(), height = cp.getHeight();
-	g.setColor(Color.YELLOW);
-	g.drawRect(0, 0, width, height);
-	try {
-	    URL url = new URL("https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png");
-	    g.drawImage(Toolkit.getDefaultToolkit().getImage(url), 0, 0, cp.getWidth(), cp.getHeight(), null);
-	    cp.recalculate();
-	} catch (Exception e) {
-	    e.printStackTrace();
-	}
+	g.setColor(Color.BLACK);
+	int so = cp.getSurroundingOffset();
+	g.setFont(new Font("Comic Sans MS", Font.PLAIN, 24)); 
+	g.drawString("Hello github!", so, g.getFontMetrics().getHeight() + so);
     }
     @Override public void paint(Graphics g) {}
     @Override public void postPaint(Graphics g) {}
