@@ -1,2 +1,3 @@
+[Back to top](#top)  
 [Home](https://github.com/abc123me/ScientificCalculator/wiki)  
-[Back to top](#top)
+(c) Jeremiah Lowe 2017
