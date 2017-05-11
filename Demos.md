@@ -1,6 +1,6 @@
 # Demos
 ## Basic usage
-Let's start by making a coordinate plane using the PlaneFactory, so we don't have creat a JFrame, etc.  
+Let's start by making a coordinate plane using the PlaneFactory, so we don't have to create a JFrame and configure everything.  
 `CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();`  
 Now, that we have a CoordinatePlane, lets add a point!  
 `Point p = new Point(new Vector2Precise(1, 1));`  
