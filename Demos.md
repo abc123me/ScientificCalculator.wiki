@@ -2,7 +2,7 @@
 ## Basic usage
 Making a coordinate plane, with window:  
 `CoordinatePlane cp = PlaneFactory.makePlaneWindow2D();`
-### Other constructors
+### PlaneFactory factories
 ``` Java
 makePlaneWindow2D(String title)
 makePlaneWindow2D(boolean fullscreen)
