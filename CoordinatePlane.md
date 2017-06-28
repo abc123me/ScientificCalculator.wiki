@@ -21,5 +21,5 @@ There is also a planefactory which will allow you to make a CoordinatePlane just
   - 'setTickColor(Color c)' Sets the axes tick color
 ### Notes:
 - It is recomended to call the `recalculate()` method **instead** of the `repaint()` method, Upon need of repaint/redraw.
-- The CoordinatePlane does not rely upon any external libraries
+- The CoordinatePlane library relies upon my BetterCollections library
 - It does NOT use normal pixel positioning it draws in world coordinates, Ex: (0, 0) would not be the top-left corner of the plane, by default, it is the center of the plane
