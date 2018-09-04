@@ -10,6 +10,7 @@
   - [PolarFunction](https://github.com/abc123me/ScientificCalculator/wiki/Functions#polarfunction)
   - [PointSlopeLine](https://github.com/abc123me/ScientificCalculator/wiki/Functions#pointslopeline)
 - [FunctionFactory](https://github.com/abc123me/ScientificCalculator/wiki/FunctionFactory#functionfactory)
+- [Required libraries](https://github.com/abc123me/ScientificCalculator/wiki/Required-libraries)
 
 
 
