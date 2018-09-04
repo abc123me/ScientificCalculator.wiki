@@ -1,3 +1,5 @@
-You need Better collections (a custom library made by me for stuff). 
+# Required libraries
 
-[Download here](https://github.com/abc123me/Better-Collections)
+- Better collections (a custom library made by me for stuff). 
+  - [Github page](https://github.com/abc123me/Better-Collections)
+  - [JAR file](https://github.com/abc123me/Better-Collections/blob/master/better-collections.jar)
