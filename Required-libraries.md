@@ -1,2 +1,3 @@
-You need Better collections (a custom library made by me for stuff). It's under the MIT License so just include my name and you'll be good!
+You need Better collections (a custom library made by me for stuff). 
+
 [Download here](https://github.com/abc123me/Better-Collections)
