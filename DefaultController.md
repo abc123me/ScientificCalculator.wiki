@@ -13,20 +13,20 @@ public void setTickAmount(int x, int y);
 ```
 It also has default keybinds as seen here:
 ```java
-public int toogleLabelsKey = KeyEvent.VK_E;
-public int zoomIn = KeyEvent.VK_W;
-public int zoomOut = KeyEvent.VK_S;
-public int zoomInH = KeyEvent.VK_LEFT;
-public int zoomOutH = KeyEvent.VK_RIGHT;
-public int zoomInV = KeyEvent.VK_UP;
-public int zoomOutV = KeyEvent.VK_DOWN;
-public int panUp = KeyEvent.VK_I;
-public int panDown = KeyEvent.VK_K;
-public int panLeft = KeyEvent.VK_J;
-public int panRight = KeyEvent.VK_L;
-public int redraw = KeyEvent.VK_SPACE;
-public int animateToggle = KeyEvent.VK_P;
-public int escapeKey = KeyEvent.VK_ESCAPE;
+public int toogleLabelsKey = KeyEvent.VK_E; //Toggles labels
+public int zoomIn = KeyEvent.VK_W; //Zooms in
+public int zoomOut = KeyEvent.VK_S; //Zooms out
+public int zoomInH = KeyEvent.VK_LEFT; //Zoom in on X axis
+public int zoomOutH = KeyEvent.VK_RIGHT; //Zoom out on X axis
+public int zoomInV = KeyEvent.VK_UP; //Zoom in on Y axis
+public int zoomOutV = KeyEvent.VK_DOWN; //Zoom out on Y axis
+public int panUp = KeyEvent.VK_I; //Pans up
+public int panDown = KeyEvent.VK_K; //Pans down
+public int panLeft = KeyEvent.VK_J; //Pans left
+public int panRight = KeyEvent.VK_L; //Pans right
+public int redraw = KeyEvent.VK_SPACE; //Redraws the plane
+public int animateToggle = KeyEvent.VK_P; //Toggles animation
+public int escapeKey = KeyEvent.VK_ESCAPE; //Calls System.exit(0);
 ```
 For animation it uses a separate animator thread for animation, but it's kinda crappy so if I were you I would implement my own animation.
 
