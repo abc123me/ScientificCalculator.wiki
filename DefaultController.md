@@ -29,3 +29,5 @@ public int animateToggle = KeyEvent.VK_P;
 public int escapeKey = KeyEvent.VK_ESCAPE;
 ```
 For animation it uses a separate animator thread for animation, but it's kinda crappy so if I were you I would implement my own animation.
+
+In terms of mouse control, the scroll wheel can be used to zoom in/out and the mouse can be dragged to move around the plane.
