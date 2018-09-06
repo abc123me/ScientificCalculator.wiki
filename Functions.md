@@ -43,6 +43,8 @@ The BinaryFunction is a function in which there is one changing variable and 2 o
      }
   }
   ```
+Recently I fixed a bug, so now you can set the point amount by overriding the `int getPointAmount()` function or override the increment with `double getIncrementer()`.
+
 ## PolarFunction
 An extension of the BinaryFunction is the PolarFunction which is essentially a Binary function where:  
 `(y = sin(t) * r(t), x = cos(t) * r(t)), where 0 < t < 2π`  
