@@ -1,0 +1,31 @@
+# DefaultController
+The DefaultController is a class used for controlling the offset, size, and miscellaneous variables of the CoordinatePlane, the DefaultController has two constructors as seen here:
+```java
+public DefaultController(CoordinatePlane);
+public DefaultController(CoordinatePlane, boolean);
+```
+The DefaultController class implements the MouseWheelListener (for zoom), MouseMotionListener (for dragging), and the KeyListener (for listening to keypresses). If using the first constructor the 3 listeners are all added to the CoordinatePlane class provided, however if the second parameter is false then it wouldn't be added. This is useful since you may want to implement a GUI with a zoom slider, instead of a mouse wheel zooming system, this can be done by the following methods:
+```java
+public void zoom(int xp, int yp, boolean forced);
+public void zoom(int xp, int yp);
+public void animateToggle();
+public void setTickAmount(int x, int y);
+```
+It also has default keybinds as seen here:
+```java
+public int toogleLabelsKey = KeyEvent.VK_E;
+public int zoomIn = KeyEvent.VK_W;
+public int zoomOut = KeyEvent.VK_S;
+public int zoomInH = KeyEvent.VK_LEFT;
+public int zoomOutH = KeyEvent.VK_RIGHT;
+public int zoomInV = KeyEvent.VK_UP;
+public int zoomOutV = KeyEvent.VK_DOWN;
+public int panUp = KeyEvent.VK_I;
+public int panDown = KeyEvent.VK_K;
+public int panLeft = KeyEvent.VK_J;
+public int panRight = KeyEvent.VK_L;
+public int redraw = KeyEvent.VK_SPACE;
+public int animateToggle = KeyEvent.VK_P;
+public int escapeKey = KeyEvent.VK_ESCAPE;
+```
+For animation it uses a separate animator thread for animation, but it's kinda crappy so if I were you I would implement my own animation.
