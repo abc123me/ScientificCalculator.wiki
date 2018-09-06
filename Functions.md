@@ -7,6 +7,8 @@ The default constructor for all functions is:
 // cp is an instance of CoordinatePlane
 cp.addFunction(UnaryFunction f);
 cp.addFunction(BinaryFunction f);
+// in the future it will become
+cp.add(Object o);
 ```
 ## Function types  
 There are four main types of functions
